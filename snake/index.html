@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-gamepad"></i> Snake Game</h1>
+            <p class="subtitle">Classic arcade game with a modern twist</p>
+        </header>
+        
+        <div class="game-area">
+            <div class="game-info">
+                <div class="score-board">
+                    <div class="score-item">
+                        <span class="score-label">SCORE</span>
+                        <span id="score" class="score-value">0</span>
+                    </div>
+                    <div class="score-item">
+                        <span class="score-label">HIGH SCORE</span>
+                        <span id="high-score" class="score-value">0</span>
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button id="start-btn" class="btn btn-start">
+                        <i class="fas fa-play"></i> Start Game
+                    </button>
+                    <button id="pause-btn" class="btn btn-pause">
+                        <i class="fas fa-pause"></i> Pause
+                    </button>
+                    <button id="reset-btn" class="btn btn-reset">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+                
+                <div class="instructions">
+                    <h3><i class="fas fa-info-circle"></i> How to Play</h3>
+                    <ul>
+                        <li>Use <span class="key"><i class="fas fa-arrow-up"></i></span> <span class="key"><i class="fas fa-arrow-down"></i></span> <span class="key"><i class="fas fa-arrow-left"></i></span> <span class="key"><i class="fas fa-arrow-right"></i></span> keys to control the snake</li>
+                        <li>Eat the <span class="food-sample"></span> food to grow and earn points</li>
+                        <li>Avoid hitting walls or yourself</li>
+                        <li>Game speeds up as your score increases</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="game-canvas-container">
+                <canvas id="game-canvas" width="600" height="600"></canvas>
+                <div class="canvas-overlay">
+                    <div class="overlay-message" id="start-message">
+                        <h2>Ready to Play?</h2>
+                        <p>Click <strong>Start Game</strong> to begin!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Snake Game &copy; 2023 | Built with HTML5, CSS3 & JavaScript</p>
+            <div class="footer-links">
+                <a href="#" class="footer-link"><i class="fas fa-code"></i> View Source</a>
+                <a href="#" class="footer-link"><i class="fas fa-question-circle"></i> Help</a>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
